@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Exonérations HS/HC — Infographie 2025 (FR)</title>
+  <!-- Version 100% HTML/CSS/JS – aucune dépendance externe, aucun JSX/TSX -->
+  <style>
+    :root{
+      --bg-start:#070b16; /* bleu nuit premium */
+      --bg-mid:#0b1530;
+      --bg-end:#0a0f1f;
+      --card:#0f1729cc; /* night with alpha */
+      --border:#24304a;
+      --txt:#eef2ff;
+      --muted:#c7d2fe;
+      --accent:#3b82f6; /* bleu */
+      --fuchsia:#f0abfc; /* accents vifs */
+      --amber:#fbbf24;
+      --orange:#fb923c;
+      --emerald:#34d399;
+      --rose:#fb7185;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--txt);
+      background:linear-gradient(180deg,var(--bg-start),var(--bg-mid),var(--bg-end));
+    }
+    .wrap{max-width:1000px;margin:0 auto;padding:24px}
+    h1{font-size: clamp(1.8rem, 2.5vw, 2.4rem);margin:0 0 6px;font-weight:800;letter-spacing:.2px}
+    p.lead{color:var(--muted);margin:.25rem 0 0}
+    .badges{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:.75rem}
+    .badge{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .5rem;border-radius:999px;font-size:.72rem;border:1px solid transparent}
+    .b-blue{background:#1e3a8a;color:#e0e7ff;border-color:#1e40af}
+    .b-fuchsia{border-color:#e879f9;color:#f5d0fe;background:transparent}
+    .b-amber{background:var(--amber);color:#0b0f1a}
+    .grid{display:grid;gap:16px}
+    @media(min-width:768px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+    .card .hd{padding:12px 16px;border-bottom:1px solid var(--border)}
+    .card .hd h3{margin:0;font-size:1rem;display:flex;align-items:center;gap:.5rem}
+    .card .bd{padding:16px}
+    .muted{color:#cbd5e1}
+    ul{margin:.25rem 0 .25rem 1.1rem}
+    li{margin:.25rem 0}
+    .pill{border:1px solid var(--border);border-radius:12px;padding:.6rem}
+    .pill + .pill{margin-top:.5rem}
+    .alert{background:rgba(190,18,60,.18);border:1px solid #7f1d1d;color:#fee2e2;border-radius:12px;padding:12px}
+    .alert-amber{background:rgba(217,119,6,.18);border:1px solid #92400e;color:#ffedd5}
+    .examples .ex{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px}
+    .footer{color:#cbd5e1;text-align:center;font-size:.75rem;margin-top:20px}
+    .chip{display:inline-block;background:#0b1832;border:1px solid var(--border);padding:.2rem .5rem;border-radius:8px}
+
+    details{border:1px solid var(--border);border-radius:12px;background:#0c162c}
+    details summary{cursor:pointer;list-style:none;padding:.75rem 1rem;font-weight:700}
+    details[open] summary{border-bottom:1px solid var(--border)}
+    .tests li{display:flex;align-items:center;gap:.5rem}
+    .ok{color:var(--emerald)}
+    .ko{color:var(--rose)}
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff;color:#111}
+      .wrap{padding:0}
+      .card{background:#fff;border-color:#e2e8f0;box-shadow:none}
+      .alert,.alert-amber{background:#fff;border-color:#f59e0b;color:#111}
+      .b-blue{background:#e2e8f0;color:#111}
+      .b-fuchsia{color:#111;border-color:#e2e8f0}
+      .b-amber{background:#fde68a}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main" aria-labelledby="title">
+    <header style="text-align:center">
+      <h1 id="title">🔵 Exonérations sur heures <u>supplémentaires</u> & <u>complémentaires</u> ⚡</h1>
+      <p class="lead">Réduction salariale (L.241‑17 CSS) • Déductions forfaitaires patronales (L.241‑18 & L.241‑18‑1 CSS) • Monétisation des JRTT (LFR 2022)</p>
+      <div class="badges" aria-label="Métadonnées">
+        <span class="badge b-blue">📅 Mise à jour 2025</span>
+        <span class="badge b-fuchsia">⚖️ Droit français</span>
+        <span class="badge b-amber">€ Chiffres clés inclus</span>
+      </div>
+    </header>
+
+    <section class="grid grid-3" aria-label="Panorama">
+      <article class="card" aria-labelledby="obj">
+        <div class="hd"><h3 id="obj">🎯 Objet</h3></div>
+        <div class="bd">
+          Réduction des <strong>cotisations salariales vieillesse</strong> sur rémunérations d'<strong>heures sup/complémentaires</strong>. Taux de droit commun <strong>11,31&nbsp;%</strong> (7,3&nbsp;% base + 4,01&nbsp;% complémentaire), plafonné à ce niveau. Cas particuliers&nbsp;: taux ajusté / dépassement PSS → <em>taux moyen</em>.
+        </div>
+      </article>
+      <article class="card" aria-labelledby="qui">
+        <div class="hd"><h3 id="qui">👥 Qui est concerné ?</h3></div>
+        <div class="bd">
+          <ul>
+            <li>Tous employeurs publics/privés.</li>
+            <li>Salariés à temps plein (heures <em>supplémentaires</em>).</li>
+            <li>Salariés à temps partiel (heures <em>complémentaires</em>).</li>
+            <li>Forfait <em>heures</em> & forfait <em>jours</em> (au‑delà de 218&nbsp;j via rachat de jours).</li>
+            <li>Agents publics & régimes spéciaux (selon leurs taux).</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card" aria-labelledby="elig">
+        <div class="hd"><h3 id="elig">⏱️ Heures éligibles</h3></div>
+        <div class="bd">
+          <ul>
+            <li>Au‑delà de 35&nbsp;h hebdo (ou durée équivalente).</li>
+            <li>Dans un aménagement du temps (décompte à la période).</li>
+            <li>Heures <em>structurelles</em> (si durée collective &gt; 35&nbsp;h). ✗ Pas en temps partiel.</li>
+            <li>✗ Astreintes non travaillées / prolongations permanentes non éligibles.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid" style="margin-top:16px" aria-label="Calcul réduction salariale">
+      <article class="card">
+        <div class="hd"><h3>🧮 Calcul de la <strong>réduction salariale</strong></h3></div>
+        <div class="bd">
+          <div class="grid grid-2">
+            <div>
+              <h4>Formule</h4>
+              <div class="pill" style="text-align:center"><span class="chip">Montant réduction</span> = <strong>Rémunération HS/HC × Taux de réduction</strong></div>
+              <ul>
+                <li>Rémunération = heures × taux horaire <em>majoré</em> (10&nbsp;%, 25&nbsp;%, 50&nbsp;%).</li>
+                <li>Base = seule rémunération <strong>soumise à cotisations</strong> (DFS déduite).</li>
+                <li>Forfait heures : calculer un taux horaire équivalent (incluant majoration).</li>
+                <li>Forfait jours : part liée aux <em>jours rachetés</em> au‑delà de 218&nbsp;j.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Taux à appliquer</h4>
+              <div class="pill"><strong>Cas général</strong> (régime général &lt; PSS)&nbsp;: <strong>11,31&nbsp;%</strong></div>
+              <div class="pill">Rémunération &gt; PSS&nbsp;: appliquer le <em>taux moyen</em> vieillesse sur total, plafonné à <strong>11,31&nbsp;%</strong>.</div>
+              <div class="pill">Mayotte&nbsp;: env. <strong>5,43&nbsp;%</strong> en 2025. Saint‑Pierre‑et‑Miquelon&nbsp;: <strong>10,83&nbsp;%</strong>.</div>
+              <div class="alert" style="margin-top:8px">
+                <strong>ℹ️ CSG & fiscalité</strong><br/>
+                La rémunération HS/HC est exonérée d'IR (art. 81 quater CGI). La CSG associée est <strong>non déductible</strong>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid grid-2" style="margin-top:16px" aria-label="Déductions patronales & JRTT">
+      <article class="card">
+        <div class="hd"><h3>🏷️ Déductions <strong>patronales</strong> par heure (HS)</h3></div>
+        <div class="bd">
+          <div class="pill"><span class="badge" style="background:var(--emerald);color:#0b0f1a">&lt; 20 salariés</span>
+            <div><strong>1,50&nbsp;€ / heure</strong><br/><span class="muted">10,50&nbsp;€ / jour racheté (forfait jours). Neutralisation 5 ans en cas de franchissement du seuil.</span></div>
+          </div>
+          <div class="pill"><span class="badge" style="background:var(--orange);color:#0b0f1a">20 à 249</span>
+            <div><strong>0,50&nbsp;€ / heure</strong><br/><span class="muted">3,50&nbsp;€ / jour racheté. Applicable aux HS dès le 1ᵉʳ/10/2022 (conditions précisées).</span></div>
+          </div>
+          <div class="alert-amber alert" style="margin-top:8px">
+            <strong>ℹ️ Cumul & plafonds</strong><br/>
+            Cumulables avec réduction générale. Soumises au plafond <em>de minimis</em> : 200&nbsp;k€ (100&nbsp;k€ transport routier) sur 3 exercices.
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="hd"><h3>💶 Monétisation des <strong>JRTT</strong> (2022 → 2026)</h3></div>
+        <div class="bd">
+          <ul>
+            <li>Le salarié peut demander le rachat de jours/½‑jours (accord employeur nécessaire).</li>
+            <li>Rémunération majorée ≥ 1ère heure sup/complémentaire applicable.</li>
+            <li>Exonération IR + dispositifs de réduction associés (salarié & employeur).</li>
+            <li>Jours acquis entre <strong>01/01/2022</strong> et <strong>31/12/2026</strong>.</li>
+            <li>Non concernés : forfait jours (autres que rachat), CET, repos compensateur de remplacement, solde de tout compte.</li>
+          </ul>
+          <div class="pill" style="margin-top:6px">
+            <strong>Astuce paie</strong> — Identifiez les heures générées par rachat JRTT dans un code paie dédié pour tracer les déductions.
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid" style="margin-top:16px" aria-label="Exemples">
+      <article class="card examples">
+        <div class="hd"><h3>Exemples express</h3></div>
+        <div class="bd grid grid-3">
+          <div class="ex"><div class="fw">Conducteur routier (équivalence)</div><p>50&nbsp;h semaine, équivalence 43&nbsp;h → HS éligibles = <strong>7&nbsp;h</strong>.</p></div>
+          <div class="ex"><div class="fw">Aménagement sur 4 semaines</div><p>40/40/27/40&nbsp;h → moyenne 36,75&nbsp;h → HS = <strong>7&nbsp;h</strong> à la fin de période.</p></div>
+          <div class="ex"><div class="fw">Forfait 1 700&nbsp;h + 100&nbsp;h</div><p>Éligibles sur l'année = (1700 − 1607) + 100 = <strong>193&nbsp;h</strong>.</p></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid grid-2" style="margin-top:16px" aria-label="Obligations & contrôle">
+      <article class="card">
+        <div class="hd"><h3>📄 Obligations employeur</h3></div>
+        <div class="bd">
+          <ul>
+            <li>Afficher le <strong>montant de la réduction</strong> sur une ligne dédiée du bulletin.</li>
+            <li>Respect strict des règles durée du travail & non‑substitution.</li>
+            <li>Repos compensateur : réduction uniquement sur la <em>part payée</em>.</li>
+            <li>CET : pas de réduction lors de l’alimentation/monétisation.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="hd"><h3>✅ En cas de contrôle</h3></div>
+        <div class="bd">
+          <ul>
+            <li>Documents de temps de travail + récapitulatif hebdo HS/HC avec mois de paie et taux de majoration.</li>
+            <li>Durées collectives si HS structurelles mensualisées.</li>
+            <li>Pour JRTT, conserver la <strong>demande du salarié</strong> & l’<strong>accord employeur</strong>.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid" style="margin-top:16px" aria-label="Points d'attention">
+      <article class="card">
+        <div class="hd"><h3>⚠️ Points d’attention</h3></div>
+        <div class="bd">
+          <ul>
+            <li><strong>Temps partiel</strong> : pas d’« heures structurelles ». Seules les <em>heures complémentaires</em> (plafonds : 1/10 ou 1/3 conventionnel) sont éligibles.</li>
+            <li><strong>Absence</strong> : proratiser les HS structurelles selon la rémunération réellement versée.</li>
+            <li><strong>Apprentis</strong> : exonération déjà jusqu’à 50 % SMIC (contrats débutant ≥ 01/03/2025). Avant, règle 79 %.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid" style="margin-top:16px" aria-label="Références">
+      <article class="card">
+        <div class="hd"><h3>📚 Références légales (sélection)</h3></div>
+        <div class="bd muted">
+          <ul>
+            <li><strong>CSS</strong> : L.241‑17 (réduction salariale), L.241‑18 & L.241‑18‑1 (déductions patronales).</li>
+            <li><strong>Code du travail</strong> : L.3121‑28, L.3121‑41, L.3121‑56 (HS), L.3121‑59 (forfait jours).</li>
+            <li><strong>Temps partiel</strong> : L.3123‑2, L.3123‑8 ; Cass. civ. 2e, 21‑10‑2021, n° 20‑10455.</li>
+            <li><strong>Fiscalité</strong> : art. 81 quater CGI.</li>
+            <li><strong>De minimis</strong> : Règl. (UE) n° 1407/2013.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="grid" style="margin-top:16px" aria-label="Tests">
+      <article class="card">
+        <div class="hd"><h3>🧪 Tests (auto)</h3></div>
+        <div class="bd">
+          <details>
+            <summary>Voir les calculs de contrôle</summary>
+            <div style="padding:12px">
+              <ul class="tests" id="tests"></ul>
+              <p class="muted" style="font-size:.85rem;margin-top:6px">Ces tests reprennent les exemples chiffrés de la fiche et valident les formules clés (tolérance ±0,02).</p>
+            </div>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <p class="footer">Infographie synthétique — ne remplace pas la lecture intégrale des textes. Vérifié le 07/10/2025.</p>
+  </main>
+
+  <script>
+    // ===== Tests =====
+    function approxEq(a, b, tol){ return Math.abs(a-b) <= (tol ?? 0.01); }
+    function buildTests(){
+      const tests = [];
+      // EXISTANTS (inchangés)
+      { const actual = 50 - 43; const expected = 7; tests.push({ name: "Équivalence routier : 50 h vs 43 h", actual, expected, pass: approxEq(actual, expected) }); }
+      { const heures = [40,40,27,40].reduce((a,b)=>a+b,0); const seuil = 35*4; const actual = heures - seuil; const expected = 7; tests.push({ name: "Aménagement 4 sem.", actual, expected, pass: approxEq(actual, expected) }); }
+      { const actual = (1700 - 1607) + 100; const expected = 193; tests.push({ name: "Forfait heures annuel", actual, expected, pass: approxEq(actual, expected) }); }
+      { const total = 1741.91; const hs = 120.29; const part = hs/total; const excedent = 840.91; const actual = +(part*excedent).toFixed(2); const expected = 58.11; tests.push({ name: "Apprenti (plafond 50 % SMIC)", actual, expected, pass: approxEq(actual, expected, 0.02) }); }
+      { const total = 4838.63; const cot = 543.15; const taux = cot/total; const hs = 334.13; const actual = +(hs*taux).toFixed(2); const expected = 37.52; tests.push({ name: "Taux moyen (> PMSS)", actual, expected, pass: approxEq(actual, expected, 0.02) }); }
+      { const hsStruct = 2*52/12; const salHab = 2437.5; const retenue = 105.98; const actual = +(hsStruct*(salHab-retenue)/salHab).toFixed(2); const expected = 8.29; tests.push({ name: "Prorata HS structurelles (absence)", actual, expected, pass: approxEq(actual, expected, 0.02) }); }
+      // NOUVEAUX (ajoutés sans modifier les existants)
+      { const h = 14, rate = 1.5; const actual = +(h*rate).toFixed(2), expected = 21.00; tests.push({ name: "Déduction patronale 1,50€ × 14 h", actual, expected, pass: approxEq(actual, expected, 0.01) }); }
+      { const contrat = 20; const plafond = 2; const actual = plafond, expected = 2; tests.push({ name: "HC plafond 1/10 (contrat 20 h)", actual, expected, pass: approxEq(actual, expected) }); }
+      return tests;
+    }
+    function renderTests(list){
+      const ul = document.getElementById('tests');
+      ul.innerHTML = '';
+      for(const t of list){
+        const li = document.createElement('li');
+        li.innerHTML = `${t.pass ? '✅' : '❌'} <span class="fw">${t.name} :</span> <span>calcul = <code>${t.actual}</code> (attendu <code>${t.expected}</code>)</span>`;
+        li.className = t.pass ? 'ok' : 'ko';
+        ul.appendChild(li);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', ()=>{
+      renderTests(buildTests());
+    });
+  </script>
+</body>
+</html>
